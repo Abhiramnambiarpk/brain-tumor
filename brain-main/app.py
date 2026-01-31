@@ -1,7 +1,7 @@
 import streamlit as st
 import tensorflow as tf
 from tensorflow import keras
-from tensorflow.keras.applications.efficientnet import preprocess_input
+from tensorflow.keras.applications import EfficientNetB3
 import numpy as np
 from PIL import Image
 import cv2
@@ -380,7 +380,7 @@ def preprocess_image(image):
     
     # Apply EfficientNet preprocessing (this is crucial!)
     # EfficientNet expects images in range [0, 255] and applies its own normalization
-    img = preprocess_input(img)
+    img = EfficientNetB3.preprocess_input(img)
     
     return img
 
