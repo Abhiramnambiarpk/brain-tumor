@@ -1,0 +1,9 @@
+# Ignore large model file (>100MB)
+Model.h5
+
+# Ignore environment variables (Secrets)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
